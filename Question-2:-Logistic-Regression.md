@@ -1,6 +1,10 @@
 # Problem
 
+Detect presence of heart disease based on set of patient features via logistic regression. Tweak hyper-parameters to see how it impacts model performance.
+
 # Dataset
+
+LINK: https://www.kaggle.com/ronitf/heart-disease-uci
 
 # Results
 
