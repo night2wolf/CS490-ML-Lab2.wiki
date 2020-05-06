@@ -1,6 +1,10 @@
 # Problem
 
+Predict mpg off of a set of car features using linear regression. Tweak hyper-parameters to see how it impacts model performance.
+
 # Dataset
+
+LINK: http://archive.ics.uci.edu/ml/machine-learning-databases/auto-mpg/auto-mpg.data
 
 # Results
 
@@ -14,6 +18,7 @@ MEAN SQUARED ERROR: 172.0436553955078
 MEAN ABSOLUTE ERROR: 11.08707332611084
 
 ### History Trends
+![](https://github.com/night2wolf/CS490-ML-Lab2/blob/master/question-1/output/tboard_graph.JPG)
 ![](https://github.com/night2wolf/CS490-ML-Lab2/blob/master/question-1/output/base_loss.png)
 ![](https://github.com/night2wolf/CS490-ML-Lab2/blob/master/question-1/output/base_mae.png)
 ![](https://github.com/night2wolf/CS490-ML-Lab2/blob/master/question-1/output/base_mse.png)
