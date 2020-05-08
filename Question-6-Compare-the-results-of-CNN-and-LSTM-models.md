@@ -73,12 +73,10 @@ Accuracy: 65.74%, loss: 0.89
 LSTM model performance for sentiment analysis problem is below:
 Accuracy: 66.40%, loss: 0.86
 
-Epoch V Accuracy Graph for CNN:
-![CNN Epoch Vs Accuracy graph](https://drive.google.com/open?id=1xZhFot4qxlQce7urTw7OV8mxlWPNR75V)
+[Epoch V Accuracy Graph for CNN](https://drive.google.com/file/d/1xZhFot4qxlQce7urTw7OV8mxlWPNR75V/view)
 
-Epoch Vs Loss Graph for CNN:
-![CNN Epoch Vs Loss Graph](https://drive.google.com/open?id=1Pib8B6rDKyFBjWZLukJHJnMHTOQ6mPtq)
-Epoch V Accuracy Graph for LSTM:
-![LSTM Epoch Vs Accuracy Graph](https://drive.google.com/open?id=1pCTNgJDF23kcyh2JVsYOTMg1r3eslcVC)
-Epoch V Loss Graph for LSTM:
-![Epoch V Loss Graph for LSTM](https://drive.google.com/open?id=1x8IsETf6Z4Du9r5r96ns1Zc5YkljcbwI)
+[Epoch Vs Loss Graph for CNN](https://drive.google.com/open?id=1Pib8B6rDKyFBjWZLukJHJnMHTOQ6mPtq/view)
+
+[Epoch V Accuracy Graph for LSTM](https://drive.google.com/open?id=1pCTNgJDF23kcyh2JVsYOTMg1r3eslcVC)
+
+[Epoch V Loss Graph for LSTM](https://drive.google.com/open?id=1x8IsETf6Z4Du9r5r96ns1Zc5YkljcbwI)
